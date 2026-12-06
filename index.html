@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS IAM & EC2 | My Cloud Project</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f6fb;
+  color: #24364b;
+  line-height: 1.7;
+}
+header {
+  background: linear-gradient(120deg,#102b46,#176b91);
+  color: white;
+  padding: 55px 20px;
+  text-align: center;
+}
+header h1 { font-size: 36px; margin-bottom: 12px; }
+header p { color: #d9eafa; }
+nav {
+  background: #ffffff;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 2px 8px #0001;
+}
+nav a {
+  color: #176b91;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 18px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 22px;
+  box-shadow: 0 5px 18px #17344d12;
+  border-left: 5px solid #1686a5;
+}
+h2 { color: #176b91; margin-bottom: 12px; }
+h3 { color: #254e6c; margin: 12px 0 5px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 16px;
+}
+.feature {
+  background: #e8f4fa;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+.feature span { font-size: 35px; }
+.steps li { margin: 10px 0 10px 22px; }
+.tag {
+  display: inline-block;
+  background: #dff4eb;
+  color: #13744d;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+footer {
+  background: #102b46;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <span class="tag">BEGINNER CLOUD PROJECT</span>
+  <h1>☁️ AWS IAM & EC2</h1>
+  <p>My Journey into Cloud Computing and AWS</p>
+  <p>Learning • Building • Exploring</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#iam">IAM</a>
+  <a href="#ec2">EC2</a>
+  <a href="#security">Security</a>
+  <a href="#steps">Project</a>
+</nav>
+
+<div class="container">
+
+<section class="card" id="about">
+  <h2>👋 Welcome to My AWS Project!</h2>
+  <p>
+    Welcome to my first cloud computing project!
+    In this project, I am learning how Amazon Web
+    Services helps us manage cloud resources,
+    control access and host websites.
+  </p>
+  <p>
+    This website introduces AWS IAM, Amazon EC2,
+    cloud security and basic website deployment.
+  </p>
+</section>
+
+<section class="card" id="iam">
+  <h2>🔐 1. AWS Identity and Access Management (IAM)</h2>
+  <p>
+    AWS IAM helps manage who can access AWS resources
+    and what actions they are allowed to perform.
+  </p>
+  <div class="grid">
+    <div class="feature">
+      <span>👤</span>
+      <h3>IAM Users</h3>
+      <p>Identities used to access AWS services.</p>
+    </div>
+    <div class="feature">
+      <span>👥</span>
+      <h3>IAM Groups</h3>
+      <p>Organise users with similar permissions.</p>
+    </div>
+    <div class="feature">
+      <span>🎭</span>
+      <h3>IAM Roles</h3>
+      <p>Provide temporary permissions to trusted users and services.</p>
+    </div>
+    <div class="feature">
+      <span>📜</span>
+      <h3>IAM Policies</h3>
+      <p>Define which actions are allowed or denied.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="ec2">
+  <h2>💻 2. Amazon EC2</h2>
+  <p>
+    Amazon Elastic Compute Cloud (EC2) provides
+    virtual servers in the AWS cloud. We can use
+    these servers to run applications and websites.
+  </p>
+  <div class="grid">
+    <div class="feature">
+      <span>🖥️</span>
+      <h3>Virtual Server</h3>
+      <p>Run applications in the cloud.</p>
+    </div>
+    <div class="feature">
+      <span>⚙️</span>
+      <h3>Configuration</h3>
+      <p>Select operating systems and instance types.</p>
+    </div>
+    <div class="feature">
+      <span>🌐</span>
+      <h3>Hosting</h3>
+      <p>Deploy websites and web applications.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="security">
+  <h2>🛡️ 3. AWS Security</h2>
+  <h3>Principle of Least Privilege</h3>
+  <p>
+    Give users and applications only the permissions
+    they need to complete their tasks.
+  </p>
+  <h3>Security Groups</h3>
+  <p>
+    Security Groups act as virtual firewalls that
+    control inbound and outbound network traffic
+    for EC2 instances.
+  </p>
+  <h3>Basic Website Ports</h3>
+  <p>HTTP: Port 80</p>
+  <p>HTTPS: Port 443</p>
+  <p>SSH: Port 22 (restrict access to trusted sources)</p>
+</section>
+
+<section class="card" id="steps">
+  <h2>🚀 4. My Project Learning Journey</h2>
+  <ol class="steps">
+    <li>Learned the fundamentals of AWS IAM.</li>
+    <li>Explored users, groups, roles and policies.</li>
+    <li>Studied the principle of least privilege.</li>
+    <li>Learned how to launch an EC2 instance.</li>
+    <li>Explored Security Groups and server connections.</li>
+    <li>Created a basic HTML website.</li>
+    <li>Prepared this project for GitHub hosting.</li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>🎯 What I Learned</h2>
+  <p>
+    This project helped me understand the basics
+    of cloud computing, access management,
+    virtual servers and website hosting.
+    I am excited to continue learning AWS
+    and developing my cloud skills.
+  </p>
+  <p><strong>Technology:</strong> AWS | IAM | EC2 | HTML | CSS</p>
+  <p><strong>Project:</strong> AWS IAM & EC2 Beginner Project</p>
+</section>
+
+</div>
+
+<footer>
+  <h3 style="color:white">☁️ My AWS Learning Journey</h3>
+  <p>Built with HTML and CSS | AWS IAM & EC2 Project</p>
+  <p>Keep Learning. Keep Building. Keep Growing! ❤️</p>
+</footer>
+
+</body>
+</html>
